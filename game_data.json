@@ -1095,6 +1095,10 @@
         {
           "start": "2021-04-22",
           "end": ""
+        },
+        {
+          "start": "2026-11-19",
+          "end": "2026-11-26"
         }
       ],
       "platforms": [
@@ -1104,7 +1108,7 @@
       "epic_rating": 4.62,
       "sandbox_id": "df37f065c3f14eadbf011177396e2966",
       "store_url": "https://store.epicgames.com/en-US/p/alien-isolation",
-      "updated_at": "2026-06-03"
+      "updated_at": "2026-11-13"
     },
     "hltb": {
       "found": true,
@@ -15581,12 +15585,21 @@
         {
           "start": "2026-11-12",
           "end": "2026-11-19"
+        },
+        {
+          "start": "2026-11-13",
+          "end": ""
         }
       ],
       "platforms": [
+        "android",
+        "ios",
         "pc"
       ],
-      "updated_at": "2026-11-06"
+      "epic_id": "9975548b6d404a94b8a9bdb34cad49e9",
+      "sandbox_id": "02d659f31e1c43a78c43fd9fd9edc089",
+      "store_url": "https://store.epicgames.com/en-US/p/knightica-3be45c",
+      "updated_at": "2026-11-13"
     }
   },
   "Knockout City - Armazillo DLC Pack": {
@@ -16931,6 +16944,29 @@
       "complete": 12.93,
       "all_styles": 11.34,
       "updated_at": "2026-05-07"
+    }
+  },
+  "Mark of the Deep": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-11-13"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-11-13"
+    },
+    "epic": {
+      "slug": "2fd257a6cd80405a833f9004ff07993a",
+      "free_dates": [
+        {
+          "start": "2026-11-19",
+          "end": "2026-11-26"
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "updated_at": "2026-11-13"
     }
   },
   "Marvel's Guardians of the Galaxy": {
