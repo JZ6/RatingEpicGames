@@ -1095,10 +1095,6 @@
         {
           "start": "2021-04-22",
           "end": ""
-        },
-        {
-          "start": "2026-11-19",
-          "end": "2026-11-26"
         }
       ],
       "platforms": [
@@ -1108,7 +1104,7 @@
       "epic_rating": 4.62,
       "sandbox_id": "df37f065c3f14eadbf011177396e2966",
       "store_url": "https://store.epicgames.com/en-US/p/alien-isolation",
-      "updated_at": "2026-11-13"
+      "updated_at": "2026-11-20"
     },
     "hltb": {
       "found": true,
@@ -3888,6 +3884,29 @@
       "complete": 4.05,
       "all_styles": 3.97,
       "updated_at": "2026-05-07"
+    }
+  },
+  "Bread and Fred": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-11-20"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-11-20"
+    },
+    "epic": {
+      "slug": "3435439bd89847608f5299fb297d1466",
+      "free_dates": [
+        {
+          "start": "2026-11-26",
+          "end": "2026-12-03"
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "updated_at": "2026-11-20"
     }
   },
   "Breathedge": {
@@ -10683,6 +10702,29 @@
       "updated_at": "2026-05-07"
     }
   },
+  "Firestone – Idle Clicker Online RPG": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-11-20"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-11-20"
+    },
+    "epic": {
+      "slug": "1185abfe7c554a1e8c528aba37bf3d0f",
+      "free_dates": [
+        {
+          "start": "2026-11-26",
+          "end": "2026-12-03"
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "updated_at": "2026-11-20"
+    }
+  },
   "Firestone Free Offer": {
     "steam": {
       "found": false
@@ -16390,6 +16432,35 @@
       "updated_at": "2026-05-07"
     }
   },
+  "Lonesome Village": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-11-20"
+    },
+    "metacritic": {
+      "found": true,
+      "score": 71,
+      "slug": "lonesome-village-android-15d165",
+      "source": "josephmate",
+      "updated_at": "2026-11-20",
+      "url": "https://www.metacritic.com/game/lonesome-village/"
+    },
+    "epic": {
+      "slug": "lonesome-village-android-15d165",
+      "free_dates": [
+        {
+          "start": "2026-11-20",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "store_url": "https://store.epicgames.com/en-US/p/lonesome-village-android-15d165",
+      "updated_at": "2026-11-20"
+    }
+  },
   "LONESTAR": {
     "steam": {
       "found": true,
@@ -16952,8 +17023,12 @@
       "updated_at": "2026-11-13"
     },
     "metacritic": {
-      "found": false,
-      "updated_at": "2026-11-13"
+      "found": true,
+      "updated_at": "2026-11-20",
+      "score": 81,
+      "slug": "mark-of-the-deep-f7dc08",
+      "source": "josephmate",
+      "url": "https://www.metacritic.com/game/mark-of-the-deep/"
     },
     "epic": {
       "slug": "2fd257a6cd80405a833f9004ff07993a",
@@ -16966,7 +17041,10 @@
       "platforms": [
         "pc"
       ],
-      "updated_at": "2026-11-13"
+      "epic_id": "1f9a12b06b4f437790b6913ad136a08c",
+      "sandbox_id": "3d6441ab9d4246208bc97d7babf664b5",
+      "store_url": "https://store.epicgames.com/en-US/p/mark-of-the-deep-f7dc08",
+      "updated_at": "2026-11-20"
     }
   },
   "Marvel's Guardians of the Galaxy": {
