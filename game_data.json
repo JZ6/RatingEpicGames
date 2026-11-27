@@ -504,6 +504,35 @@
       "updated_at": "2026-05-07"
     }
   },
+  "A Tiny Sticker Tale": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-11-27"
+    },
+    "metacritic": {
+      "found": true,
+      "score": 78,
+      "slug": "a-tiny-sticker-tale-android-7c58b7",
+      "source": "josephmate",
+      "updated_at": "2026-11-27",
+      "url": "https://www.metacritic.com/game/a-tiny-sticker-tale/"
+    },
+    "epic": {
+      "slug": "a-tiny-sticker-tale-android-7c58b7",
+      "free_dates": [
+        {
+          "start": "2026-11-27",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "store_url": "https://store.epicgames.com/en-US/p/a-tiny-sticker-tale-android-7c58b7",
+      "updated_at": "2026-11-27"
+    }
+  },
   "Absolute Drift": {
     "steam": {
       "found": true,
@@ -3892,8 +3921,12 @@
       "updated_at": "2026-11-20"
     },
     "metacritic": {
-      "found": false,
-      "updated_at": "2026-11-20"
+      "found": true,
+      "updated_at": "2026-11-27",
+      "score": 63,
+      "slug": "bread-and-fred-1db362",
+      "source": "josephmate",
+      "url": "https://www.metacritic.com/game/bread-and-fred/"
     },
     "epic": {
       "slug": "3435439bd89847608f5299fb297d1466",
@@ -3906,7 +3939,11 @@
       "platforms": [
         "pc"
       ],
-      "updated_at": "2026-11-20"
+      "epic_id": "f0a333114190492c84a9decd2bb43875",
+      "epic_rating": 3.69,
+      "sandbox_id": "7e95faaa77054b80828dd7d64bbeb4ff",
+      "store_url": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362",
+      "updated_at": "2026-11-27"
     }
   },
   "Breathedge": {
@@ -10722,7 +10759,11 @@
       "platforms": [
         "pc"
       ],
-      "updated_at": "2026-11-20"
+      "epic_id": "0623017cf9f341efbe07557f46beb4e8",
+      "epic_rating": 3.63,
+      "sandbox_id": "bda8d2133655435982b9118972792328",
+      "store_url": "https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b",
+      "updated_at": "2026-11-27"
     }
   },
   "Firestone Free Offer": {
@@ -24966,6 +25007,29 @@
       "coop": 19.71,
       "all_styles": 32.02,
       "updated_at": "2026-05-07"
+    }
+  },
+  "Strange Antiquities": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-11-27"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-11-27"
+    },
+    "epic": {
+      "slug": "e87a7fa33e704dedb97a9927f0750857",
+      "free_dates": [
+        {
+          "start": "2026-12-03",
+          "end": "2026-12-10"
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "updated_at": "2026-11-27"
     }
   },
   "Strange Horticulture": {
