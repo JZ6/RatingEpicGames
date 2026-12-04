@@ -13168,6 +13168,31 @@
       "updated_at": "2026-05-07"
     }
   },
+  "Hidden around the World": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-04"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-12-04"
+    },
+    "epic": {
+      "slug": "hidden-around-the-world-android-11f5f3",
+      "free_dates": [
+        {
+          "start": "2026-12-04",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "store_url": "https://store.epicgames.com/en-US/p/hidden-around-the-world-android-11f5f3",
+      "updated_at": "2026-12-04"
+    }
+  },
   "Hidden Folks": {
     "steam": {
       "found": true,
@@ -25015,8 +25040,12 @@
       "updated_at": "2026-11-27"
     },
     "metacritic": {
-      "found": false,
-      "updated_at": "2026-11-27"
+      "found": true,
+      "updated_at": "2026-12-04",
+      "score": 81,
+      "slug": "strange-antiquities-e37660",
+      "source": "josephmate",
+      "url": "https://www.metacritic.com/game/strange-antiquities/"
     },
     "epic": {
       "slug": "e87a7fa33e704dedb97a9927f0750857",
@@ -25029,7 +25058,11 @@
       "platforms": [
         "pc"
       ],
-      "updated_at": "2026-11-27"
+      "epic_id": "72bd05148adb4e2cacb8b2efaa4c0297",
+      "epic_rating": 4.79,
+      "sandbox_id": "ca2e8ee2cacc4b69abd275a50422b010",
+      "store_url": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+      "updated_at": "2026-12-04"
     }
   },
   "Strange Horticulture": {
