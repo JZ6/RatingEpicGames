@@ -23825,6 +23825,32 @@
       "updated_at": "2026-05-07"
     }
   },
+  "Skull and Bones Deluxe Edition": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-11"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-12-11"
+    },
+    "epic": {
+      "slug": "skull-and-bones--deluxe-edition",
+      "free_dates": [
+        {
+          "start": "2026-12-10",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "641526672f1141f68b0c0d2ae293e523",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+      "updated_at": "2026-12-11"
+    }
+  },
   "Sky Racket": {
     "steam": {
       "found": true,
