@@ -13659,6 +13659,35 @@
       "updated_at": "2026-05-07"
     }
   },
+  "Horn": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-18"
+    },
+    "metacritic": {
+      "found": true,
+      "score": 86,
+      "slug": "horn-android-5df7e3",
+      "source": "josephmate",
+      "updated_at": "2026-12-18",
+      "url": "https://www.metacritic.com/game/horn/"
+    },
+    "epic": {
+      "slug": "horn-android-5df7e3",
+      "free_dates": [
+        {
+          "start": "2026-12-11",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "store_url": "https://store.epicgames.com/en-US/p/horn-android-5df7e3",
+      "updated_at": "2026-12-18"
+    }
+  },
   "HOT WHEELS UNLEASHED™": {
     "steam": {
       "found": true,
@@ -18386,6 +18415,29 @@
       "complete": 141.33,
       "all_styles": 106.84,
       "updated_at": "2026-05-07"
+    }
+  },
+  "My Time at Sandrock": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-18"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-12-18"
+    },
+    "epic": {
+      "slug": "my-time-at-sandrock",
+      "free_dates": [
+        {
+          "start": "2026-12-17",
+          "end": "2026-12-18"
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "updated_at": "2026-12-18"
     }
   },
   "NBA 2K21": {
