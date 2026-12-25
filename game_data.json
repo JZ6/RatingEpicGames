@@ -46,6 +46,36 @@
       "updated_at": "2026-05-07"
     }
   },
+  "1000xRESIST": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": true,
+      "score": 86,
+      "slug": "1000xresist-fd0537",
+      "source": "josephmate",
+      "updated_at": "2026-12-25",
+      "url": "https://www.metacritic.com/game/1000xresist/"
+    },
+    "epic": {
+      "slug": "1000xresist-fd0537",
+      "free_dates": [
+        {
+          "start": "2026-12-19",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "72467132b3e742c79481a79eaf6c9acc",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
+      "updated_at": "2026-12-25"
+    }
+  },
   "112 Operator": {
     "steam": {
       "found": true,
@@ -4335,15 +4365,21 @@
         {
           "start": "2026-05-28",
           "end": ""
+        },
+        {
+          "start": "2026-12-25",
+          "end": ""
         }
       ],
       "platforms": [
+        "android",
+        "ios",
         "pc"
       ],
       "epic_id": "7fc5abc8f11c471e837ddd00ce963350",
       "sandbox_id": "d5241c76f178492ea1540fce45616757",
       "store_url": "https://store.epicgames.com/en-US/p/calico",
-      "updated_at": "2026-06-03"
+      "updated_at": "2026-12-25"
     },
     "hltb": {
       "found": true,
@@ -7449,6 +7485,32 @@
       "updated_at": "2026-05-07"
     }
   },
+  "Demonic Mahjong": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "epic": {
+      "slug": "demonic-mahjong-b2778d",
+      "free_dates": [
+        {
+          "start": "2026-12-21",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "74af9838712c44f7a8c3fd70a42b8acb",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
+      "updated_at": "2026-12-25"
+    }
+  },
   "Deponia: The Complete Journey": {
     "steam": {
       "found": true,
@@ -8666,6 +8728,32 @@
       "found": true,
       "hltb_id": 100027,
       "updated_at": "2026-05-07"
+    }
+  },
+  "Dungeon Clawler": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "epic": {
+      "slug": "dungeon-clawler-e9f16f",
+      "free_dates": [
+        {
+          "start": "2026-12-22",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "b2472cbf4aba450cb3b11381e23636a8",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
+      "updated_at": "2026-12-25"
     }
   },
   "Dungeon of the Endless: Apogee": {
@@ -11311,6 +11399,32 @@
       "updated_at": "2026-05-07"
     }
   },
+  "Fortune Seller": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "epic": {
+      "slug": "fortune-seller-218103",
+      "free_dates": [
+        {
+          "start": "2026-12-23",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "86cc1add6fcb4338a3507126ecb8c12b",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
+      "updated_at": "2026-12-25"
+    }
+  },
   "Freshly Frosted": {
     "steam": {
       "found": true,
@@ -12507,6 +12621,36 @@
       "pvp": 149.12,
       "all_styles": 45.38,
       "updated_at": "2026-05-07"
+    }
+  },
+  "Graveyard Keeper": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": true,
+      "score": 69,
+      "slug": "graveyard-keeper-fa5116",
+      "source": "josephmate",
+      "updated_at": "2026-12-25",
+      "url": "https://www.metacritic.com/game/graveyard-keeper/"
+    },
+    "epic": {
+      "slug": "graveyard-keeper-fa5116",
+      "free_dates": [
+        {
+          "start": "2026-12-20",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "81a75596086e4f83892d91474be74590",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
+      "updated_at": "2026-12-25"
     }
   },
   "Gravity Circuit": {
@@ -18423,8 +18567,12 @@
       "updated_at": "2026-12-18"
     },
     "metacritic": {
-      "found": false,
-      "updated_at": "2026-12-18"
+      "found": true,
+      "updated_at": "2026-12-25",
+      "score": 80,
+      "slug": "my-time-at-sandrock",
+      "source": "josephmate",
+      "url": "https://www.metacritic.com/game/my-time-at-sandrock/"
     },
     "epic": {
       "slug": "my-time-at-sandrock",
@@ -18437,7 +18585,10 @@
       "platforms": [
         "pc"
       ],
-      "updated_at": "2026-12-18"
+      "epic_id": "b5d4165634b946f2a40e5162a7b6288f",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
+      "updated_at": "2026-12-25"
     }
   },
   "NBA 2K21": {
@@ -20260,6 +20411,32 @@
       "pvp": 105.57,
       "all_styles": 4.44,
       "updated_at": "2026-05-07"
+    }
+  },
+  "PlateUp!": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "epic": {
+      "slug": "plateup-a99631",
+      "free_dates": [
+        {
+          "start": "2026-12-18",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "7b086ec5e2da42aa95a0197c4bea79e2",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/plateup-a99631",
+      "updated_at": "2026-12-25"
     }
   },
   "Potion Permit": {
@@ -22933,6 +23110,36 @@
       "complete": 13.43,
       "all_styles": 10.31,
       "updated_at": "2026-05-07"
+    }
+  },
+  "Sea of Stars: Sunset Edition": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": true,
+      "score": 87,
+      "slug": "sea-of-stars-sunset-edition-c9cf97",
+      "source": "josephmate",
+      "updated_at": "2026-12-25",
+      "url": "https://www.metacritic.com/game/sea-of-stars/"
+    },
+    "epic": {
+      "slug": "sea-of-stars-sunset-edition-c9cf97",
+      "free_dates": [
+        {
+          "start": "2026-12-24",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "pc"
+      ],
+      "epic_id": "b515df1279a240a493e3841f3e6a0dc3",
+      "sandbox_id": "d5241c76f178492ea1540fce45616757",
+      "store_url": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
+      "updated_at": "2026-12-25"
     }
   },
   "Second Extinction": {
@@ -26950,6 +27157,35 @@
       "complete": 31.7,
       "all_styles": 13.96,
       "updated_at": "2026-05-07"
+    }
+  },
+  "The Dark Meadow": {
+    "steam": {
+      "found": false,
+      "updated_at": "2026-12-25"
+    },
+    "metacritic": {
+      "found": true,
+      "score": 79,
+      "slug": "the-dark-meadow-android-a2569a",
+      "source": "josephmate",
+      "updated_at": "2026-12-25",
+      "url": "https://www.metacritic.com/game/the-dark-meadow/"
+    },
+    "epic": {
+      "slug": "the-dark-meadow-android-a2569a",
+      "free_dates": [
+        {
+          "start": "2026-12-18",
+          "end": ""
+        }
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "store_url": "https://store.epicgames.com/en-US/p/the-dark-meadow-android-a2569a",
+      "updated_at": "2026-12-25"
     }
   },
   "The Darkside Detective": {
